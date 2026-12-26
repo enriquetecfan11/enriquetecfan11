@@ -2,11 +2,13 @@
 
 # Enrique Rodríguez
 
-### Chief Artificial Intelligence Officer (CAIO) · AI Engineer · Software Developer
+### I lead and build AI and software projects
 
 **I build AI systems that actually do things.**
 
 AI × Software Engineering × Automation
+
+**[Visit my website](https://enriquetecfan11.github.io/PersonalWebPage/)**
 
 </div>
 
@@ -41,14 +43,26 @@ n8n · Docker · Linux · Proxmox · PostgreSQL · Supabase
 
 ## Featured Work
 
-### Proxmox MCP
-Connecting AI agents with real infrastructure through MCP.
+### [Biavent](https://biavent.com)
+Professional networking platform for events. I develop and maintain it.
 
-### AI Automation
-Building intelligent workflows that combine LLMs, APIs, tools and business processes.
+### [MeetFind](https://github.com/enriquetecfan11/MeetFind)
+Desktop app that records, transcribes and summarizes meetings with AI. With local models, everything stays on your computer. Based on the open source project Meetily.
 
-### Knowledge Systems
+### AI workflows with n8n
+Connecting AI models with APIs, MCP servers, databases and messaging, so a whole process can run on its own.
+
+### Knowledge systems
 Designing RAG architectures and AI assistants connected to internal company knowledge.
+
+---
+
+## Lab
+
+Personal projects, for the joy of learning.
+
+- **[Proxmox MCP](https://github.com/enriquetecfan11/proxmox-mcp)**: AI agents connected to real infrastructure through MCP.
+- **Raspberry Pi and ESP32**: sensors, lights and LED displays controlled from n8n and Telegram.
 
 ---
 
@@ -62,7 +76,7 @@ Designing RAG architectures and AI assistants connected to internal company know
 
 ## Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/enrique-rodriguez-vela/) · [GitHub](https://github.com/enriquetecfan11) · [Email](mailto:kikerodrivela@gmail.com)
+[Website](https://enriquetecfan11.github.io/PersonalWebPage/) · [LinkedIn](https://www.linkedin.com/in/enrique-rodriguez-vela/) · [Email](mailto:kikerodrivela@gmail.com)
 
 ---
 
