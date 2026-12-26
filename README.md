@@ -8,7 +8,7 @@
 
 AI × Software Engineering × Automation
 
-**[Visit my website](https://enriquetecfan11.github.io/PersonalWebPage/)**
+**[Visit my website](https://enriquetecfan11.github.io/)**
 
 </div>
 
@@ -76,7 +76,7 @@ Personal projects, for the joy of learning.
 
 ## Let's Connect
 
-[Website](https://enriquetecfan11.github.io/PersonalWebPage/) · [LinkedIn](https://www.linkedin.com/in/enrique-rodriguez-vela/) · [Email](mailto:kikerodrivela@gmail.com)
+[Website](https://enriquetecfan11.github.io/) · [LinkedIn](https://www.linkedin.com/in/enrique-rodriguez-vela/) · [Email](mailto:kikerodrivela@gmail.com)
 
 ---
 
